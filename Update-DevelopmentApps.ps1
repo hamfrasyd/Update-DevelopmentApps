@@ -34,7 +34,7 @@ param(
 $ErrorActionPreference = 'Stop'
 
 # Self-update settings. Change only GitHubOwner when creating your repository.
-$ScriptVersion = '1.0.0'
+$ScriptVersion = '1.0.2'
 $GitHubOwner = 'hamfrasyd'
 $GitHubRepository = 'Update-DevelopmentApps'
 
