@@ -60,7 +60,7 @@ $ApplicationDefinitions = @(
     @{ Name = 'Obsidian';                           PackageId = 'Obsidian.Obsidian' }
     @{ Name = 'Notepad++';                          PackageId = 'Notepad++.Notepad++' }
     @{ Name = 'Postman';                            PackageId = 'Postman.Postman' }
-    @{ Name = 'Wireshark';                          PackageId = 'WiresharkFoundation.Wireshark' }
+    #@{ Name = 'Wireshark';                          PackageId = 'WiresharkFoundation.Wireshark' }
     @{ Name = 'Visual Studio 2026 Enterprise';      PackageId = 'Microsoft.VisualStudio.Enterprise' }
     @{ Name = 'VS Code';                            PackageId = 'Microsoft.VisualStudioCode' }
     @{ Name = 'Cursor';                             PackageId = 'Anysphere.Cursor' }
@@ -71,7 +71,7 @@ $ApplicationDefinitions = @(
     @{ Name = 'Neo4j Desktop';                      PackageId = 'Neo4j.Neo4jDesktop' }
     @{ Name = 'MongoDB Compass';                    PackageId = 'MongoDB.Compass.Full'}
     @{ Name = 'MongoDB Shell';                      PackageId = 'MongoDB.Shell'}
-    @{ Name = 'DataGrip';                           PackageId = 'JetBrains.DataGrip'; ManagerPackageId = 'JetBrains.Toolbox' }
+    #@{ Name = 'DataGrip';                           PackageId = 'JetBrains.DataGrip'; ManagerPackageId = 'JetBrains.Toolbox' }
     @{ Name = 'Git';                                PackageId = 'Git.Git' }
     @{ Name = 'Python 3.15';                        PackageId = 'Python.Python.3.15' }
     @{ Name = 'Java JDK 25 LTS';                    PackageId = 'EclipseAdoptium.Temurin.25.JDK' }
